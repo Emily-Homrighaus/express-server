@@ -1,0 +1,1 @@
+JSON (Javascript Object Notation) is a data format used to store and exchange information between systems. It represents data as key–value pairs and arrays, making it easy for both humans to read and machines to parse.
