@@ -11,7 +11,15 @@
 		"3000": { "label": "Express App" }
   },
   
-	"remoteUser": "node"
+	"remoteUser": "node",
+
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"bruno-api-client.bruno"
+			]
+		}
+	}
 	
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
